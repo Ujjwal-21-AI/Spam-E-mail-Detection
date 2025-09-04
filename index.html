@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Email Detector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Loading Animation -->
+    <div id="loading-screen">
+        <h1>Welcome to Spam Email Detector</h1>
+    </div>
+    
+    <!-- Logo Section -->
+    <img src="https://i.imgur.com/b7yxkKV.png" alt="Project Logo" class="logo">
+
+    <h1 class="typing-effect">Spam Email Detector</h1>
+
+    <!-- Sign-Up Section -->
+    <div id="signup-section" class="section">
+        <h2>Sign Up</h2>
+        <form id="signup-form">
+            <input type="text" id="signup-username" placeholder="Username" required />
+            <input type="email" id="signup-email" placeholder="Email" required />
+            <input type="password" id="signup-password" placeholder="Password" required />
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <!-- Email Input Section -->
+    <div id="email-input-section" class="section hidden">
+        <h2>Analyze Email Content</h2>
+        <form id="email-form">
+            <textarea id="email-content" placeholder="Paste your email content here..." required></textarea>
+            <button type="submit">Check for Spam</button>
+        </form>
+    </div>
+
+    <!-- Detection Results Section -->
+    <div id="results-section" class="section hidden">
+        <h2>Detection Results</h2>
+        <p>Email Status: <span id="email-status"></span></p>
+        <p>Spam Score: <span id="spam-score"></span></p>
+        <button id="reset-button">Analyze Another Email</button>
+        <button id="view-history-button">View History</button>
+    </div>
+
+    <!-- History Section -->
+    <div id="history-section" class="section hidden">
+        <h2>Analysis History</h2>
+        <ul id="history-list"></ul>
+        <button id="back-button">Back to Results</button>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
